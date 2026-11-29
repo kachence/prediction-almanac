@@ -6,7 +6,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 [![platforms](https://img.shields.io/badge/platforms-16-2ea44f)](#platforms)
 [![data sources](https://img.shields.io/badge/data%20sources-13-2ea44f)](#data-sources)
-[![tools](https://img.shields.io/badge/tools-44-2ea44f)](#tools)
+[![tools](https://img.shields.io/badge/tools-45-2ea44f)](#tools)
 [![hosted page](https://img.shields.io/badge/hosted-kacho.io-2ea44f)](https://kacho.io/wiki/prediction-markets-directory)
 [![generated](https://img.shields.io/badge/README-generated%20daily-blue)](SPEC.md)
 [![licence](https://img.shields.io/badge/code-MIT-lightgrey)](LICENSE)
@@ -184,6 +184,7 @@ something that isn't here,
 
 | Tool | Covers | Access | Description |
 |---|---|---|---|
+| **[ArtificialWatch](https://artificialwatch.com/odds)** | polymarket | free | Free no-signup board of Polymarket's AI-model markets: who holds #1 on the arena.ai text leaderboard by date, plus next-release markets per lab, with prices by deadline and volume. |
 | **[Dune: Kalshi Overview](https://dune.com/datadashboards/kalshi-overview)** | kalshi | free | Dedicated Kalshi dashboard covering exchange volume, trade counts and activity trends, without a research-platform subscription. |
 | **[Dune: Prediction Markets](https://dune.com/datadashboards/prediction-markets)** | polymarket, kalshi, limitless, myriad, predict-fun | free | Multi-venue on-chain dashboard covering weekly volume, trade counts, open interest and unique users across seven venues - the broadest free venue-share view. |
 | **[OVERROUND](https://www.overround.pro)** | polymarket | freemium | Skill-adjusted leaderboard scoring resolved on-chain positions against the price paid, de-correlating events and shrinking small samples so sharp money is defensible. |
@@ -276,5 +277,5 @@ carry none, which the entries tell you.
 
 ---
 
-_Generated 2026-11-28 from [`data/`](data/). Found something dead? The refresh bot
+_Generated 2026-11-29 from [`data/`](data/). Found something dead? The refresh bot
 probably will too, but [open an issue](https://github.com/kachence/prediction-almanac/issues) anyway._

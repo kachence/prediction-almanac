@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-11-28",
+  "generated_on": "2026-11-29",
   "site": {
     "title": "Prediction Almanac",
     "repo": "kachence/prediction-almanac",
@@ -8,7 +8,7 @@
   "counts": {
     "platforms": 16,
     "sources": 14,
-    "tools": 44
+    "tools": 45
   },
   "platform_groups": [
     {
@@ -689,6 +689,17 @@
         "label": "Access"
       },
       "tools": [
+        {
+          "name": "ArtificialWatch",
+          "url": "https://artificialwatch.com/odds",
+          "description": "Free no-signup board of Polymarket's AI-model markets: who holds #1 on the arena.ai text leaderboard by date, plus next-release markets per lab, with prices by deadline and volume.",
+          "covers": "polymarket",
+          "extra": "free",
+          "stars": null,
+          "last_commit": null,
+          "health": null,
+          "access": null
+        },
         {
           "name": "Dune: Kalshi Overview",
           "url": "https://dune.com/datadashboards/kalshi-overview",
