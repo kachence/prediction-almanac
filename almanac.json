@@ -8,7 +8,7 @@
   "counts": {
     "platforms": 16,
     "sources": 14,
-    "tools": 46
+    "tools": 47
   },
   "platform_groups": [
     {
@@ -617,6 +617,17 @@
           "stars": 5,
           "last_commit": "2026-10-02",
           "health": "active",
+          "access": null
+        },
+        {
+          "name": "EVPoly",
+          "url": "https://github.com/Degenapetrader/EVPOLY",
+          "description": "Rust Polymarket engine: premarket-ladder and EVSnipe loops on crypto markets plus sports market making behind a shared risk arbiter; noncommercial licence, 0.1% builder fee per fill.",
+          "covers": "polymarket",
+          "extra": null,
+          "stars": null,
+          "last_commit": null,
+          "health": null,
           "access": null
         }
       ]

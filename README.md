@@ -6,7 +6,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 [![platforms](https://img.shields.io/badge/platforms-16-2ea44f)](#platforms)
 [![data sources](https://img.shields.io/badge/data%20sources-13-2ea44f)](#data-sources)
-[![tools](https://img.shields.io/badge/tools-46-2ea44f)](#tools)
+[![tools](https://img.shields.io/badge/tools-47-2ea44f)](#tools)
 [![hosted page](https://img.shields.io/badge/hosted-kacho.io-2ea44f)](https://kacho.io/wiki/prediction-markets-directory)
 [![generated](https://img.shields.io/badge/README-generated%20daily-blue)](SPEC.md)
 [![licence](https://img.shields.io/badge/code-MIT-lightgrey)](LICENSE)
@@ -166,6 +166,7 @@ something that isn't here,
 | **[Olas Predict trader](https://github.com/valory-xyz/trader)** | polymarket, omen | 88★ · 2026-11-27 | Autonomous trading agent shipped as an on-chain Olas service, with separate strategies for Polymarket on Polygon and Omen on Gnosis. |
 | **[prediction-market-agent-tooling](https://github.com/gnosis/prediction-market-agent-tooling)** | polymarket, manifold, omen | 65★ · 2026-04-22 | Gnosis toolkit for building AI agents that trade on prediction markets. |
 | **[Garnet](https://github.com/AndreySchurko/garnet-polymarket)** | polymarket | 5★ · 2026-10-02 | Self-hosted Polymarket copy-trading engine in Rust: mirrors wallets you pick, detects their fills three ways, with shadow mode at real fees and per-event caps. BUSL, free for individuals only. |
+| **[EVPoly](https://github.com/Degenapetrader/EVPOLY)** | polymarket | - | Rust Polymarket engine: premarket-ladder and EVSnipe loops on crypto markets plus sports market making behind a shared risk arbiter; noncommercial licence, 0.1% builder fee per fill. |
 
 ### Cross-venue search & arbitrage
 
