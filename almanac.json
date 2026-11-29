@@ -8,7 +8,7 @@
   "counts": {
     "platforms": 16,
     "sources": 14,
-    "tools": 48
+    "tools": 49
   },
   "platform_groups": [
     {
@@ -681,6 +681,17 @@
           "url": "https://adj.news",
           "description": "News and research terminal built around prediction-market data, with a market-data API.",
           "covers": "polymarket, kalshi, manifold, metaculus",
+          "extra": "free",
+          "stars": null,
+          "last_commit": null,
+          "health": null,
+          "access": null
+        },
+        {
+          "name": "Can I Bet In?",
+          "url": "https://canibetin.com/prediction-market-price-gaps/",
+          "description": "Free no-signup comparison of the same outcomes across Kalshi, Polymarket and PredictIt, refreshed about every minute, with a public JSON feed of every matched price.",
+          "covers": "kalshi, polymarket, predictit",
           "extra": "free",
           "stars": null,
           "last_commit": null,
