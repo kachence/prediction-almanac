@@ -8,7 +8,7 @@
   "counts": {
     "platforms": 16,
     "sources": 14,
-    "tools": 47
+    "tools": 48
   },
   "platform_groups": [
     {
@@ -686,6 +686,17 @@
           "last_commit": null,
           "health": null,
           "access": null
+        },
+        {
+          "name": "Dissonance.fi",
+          "url": "https://dissonance.fi",
+          "description": "Cross-venue arbitrage feed across Kalshi, Polymarket, Limitless, ProphetX and Novig: fee- and depth-checked pair and bundle arbs, free Telegram alerts, full signal feed in prepaid Pro.",
+          "covers": "polymarket, kalshi, limitless",
+          "extra": "freemium",
+          "stars": null,
+          "last_commit": null,
+          "health": null,
+          "access": "freemium"
         }
       ]
     },

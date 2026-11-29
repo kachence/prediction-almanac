@@ -6,7 +6,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 [![platforms](https://img.shields.io/badge/platforms-16-2ea44f)](#platforms)
 [![data sources](https://img.shields.io/badge/data%20sources-13-2ea44f)](#data-sources)
-[![tools](https://img.shields.io/badge/tools-47-2ea44f)](#tools)
+[![tools](https://img.shields.io/badge/tools-48-2ea44f)](#tools)
 [![hosted page](https://img.shields.io/badge/hosted-kacho.io-2ea44f)](https://kacho.io/wiki/prediction-markets-directory)
 [![generated](https://img.shields.io/badge/README-generated%20daily-blue)](SPEC.md)
 [![licence](https://img.shields.io/badge/code-MIT-lightgrey)](LICENSE)
@@ -178,6 +178,7 @@ something that isn't here,
 | **[Predicts.guru](https://www.predicts.guru)** | polymarket, kalshi, limitless | free | No-login wallet checker, smart-money radar and live trade feed, plus an arbitrage scanner matching Polymarket against Kalshi and Limitless. |
 | **[Chironus Scanner](https://chironus.com/scanner)** | polymarket, kalshi | freemium | Scanner across all live Polymarket and Kalshi markets with category, volume, price-band and time-to-close filters; free tier serves delayed prices. |
 | **[Adjacent News](https://adj.news)** | polymarket, kalshi, manifold, metaculus | free | News and research terminal built around prediction-market data, with a market-data API. |
+| **[Dissonance.fi](https://dissonance.fi)** | polymarket, kalshi, limitless | freemium | Cross-venue arbitrage feed across Kalshi, Polymarket, Limitless, ProphetX and Novig: fee- and depth-checked pair and bundle arbs, free Telegram alerts, full signal feed in prepaid Pro. |
 
 ### Dashboards & market data
 
