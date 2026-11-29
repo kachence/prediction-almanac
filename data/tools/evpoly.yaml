@@ -5,10 +5,10 @@ repo: https://github.com/Degenapetrader/EVPOLY
 category: bot
 platforms: [polymarket]
 github:
-  stars: null
-  last_commit: null
+  stars: 46
+  last_commit: '2026-11-24'
   license: null
-  archived: null
-  health: null
+  archived: false
+  health: active
 description: "Rust Polymarket engine: premarket-ladder and EVSnipe loops on crypto markets plus sports market making behind a shared risk arbiter; noncommercial licence, 0.1% builder fee per fill."
 tags: [crypto, market-making, execution]
