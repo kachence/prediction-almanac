@@ -118,7 +118,7 @@ would only push the useful entries further down the page.
 | Dataset | Covers | Format · granularity | Coverage | Known gaps |
 |---|---|---|---|---|
 | **[Kalshi trades (TrevorJS)](https://huggingface.co/datasets/TrevorJS/kalshi-trades)** | kalshi | parquet · trades + market metadata with outcomes | 2021-06-2026-01 (full) | Stops January 2026 and has not been updated since. No order book. |
-| **[pdata](https://pdata.world/data)** | polymarket, kalshi, manifold, myriad, limitless, opinion | - | - (unknown) | - |
+| **[pdata](https://pdata.world/data)** | polymarket, kalshi, manifold, myriad, limitless, predict-fun, opinion, gemini-predictions | gzipped JSON lines (nightly), Parquet snapshot on Zenodo, JSON REST API, read-only Postgres · price and 24h volume on change, at most every 30 min per market; 12-hour buckets after 7 days | 2026-05-present (partial) | Price history is deleted 10 days after an event closes; only its final result is kept after that. Events that closed 2026-06-02 to 2026-08-11 are missing from the results archive. Volume is in each venue's own unit (shares, contracts, Manifold play money). |
 | **[pmxt archive](https://archive.pmxt.dev/)** | polymarket, kalshi, limitless, opinion | parquet · hourly order-book snapshots | 2026-present (partial) | Per-venue start dates differ - Polymarket from February 2026, Kalshi, Limitless and Opinion from May. Polymarket splits into v1 and v2 across the CLOB migration. |
 | **[Polymarket aligned tape (TimeSeventeen)](https://huggingface.co/datasets/TimeSeventeen/Polymarket-v1)** | polymarket | parquet · trades with resolution, fees and event-normalised probability | 2022-11-2026-04, v2 continues to date (full) | Needs the companion v2 repo for coverage past the April 2026 migration. Do not pool binary, up-down and NegRisk markets without checking category. |
 | **[Polymarket L2 depth (vpcapitano)](https://huggingface.co/datasets/vpcapitano/polymarket-genesis-liquidity)** | polymarket | parquet · 10-level book depth, spread, best bid/ask | 2025-10-2026-03 (partial) | Six months only, and no resolution column - join outcomes yourself. |
@@ -197,14 +197,6 @@ something that isn't here,
 | **[PolyTracer](https://polytracer.app)** | polymarket | free | Polymarket wallet analyzer: paste any address and it replays every fill from Polygon chain data, recomputing win rate, ROI and P&L, with per-category breakdowns and a live whale feed. |
 | **[Resolve Markets](https://resolvemarkets.com)** | polymarket, kalshi, predict-fun, predictit, manifold | freemium | Multi-venue suite with separate Kalshi, Polymarket and predict.fun dashboards, whale watch, contract comparison and a purpose-built negative-risk tool. |
 
-### Data tooling
-
-*For getting, replaying and cleaning market data yourself. Anything you can only use by paying sits under Paid services instead.*
-
-| Tool | Covers | Access | Description |
-|---|---|---|---|
-| **[Marketlens](https://marketlens.trade)** | polymarket | freemium | Tick-level Polymarket book history from March 2026 across the whole catalog, not just crypto, with a backtester that models queue position, latency and slippage. Free tier, then $39/mo. |
-
 ## Research
 
 *Mostly papers, and that isn't an accident. Every venue's "learn" page is marketing. The 2026 academic work is free and genuinely useful: order-book microstructure, maker versus taker returns, where prices are systematically wrong, and how much arbitrage capacity really exists.*
@@ -250,6 +242,7 @@ something that isn't here,
 
 | Service | What | Covers | Price | Check it free | Description |
 |---|---|---|---|---|---|
+| **[Marketlens](https://marketlens.trade)** | Data tooling | polymarket | from $39/mo; free key covers the last 7 days | [sample](https://huggingface.co/marketlens) | Tick-level Polymarket book history from March 2026 across the whole catalog, not just crypto, with a backtester that models queue position, latency and slippage. |
 | **[outcometick](https://outcometick.com)** | Dataset | polymarket, predict-fun | from $10/mo per venue, $18/mo both | [sample](https://github.com/outcometick/polymarket-tick-data-samples/releases/latest/download/polymarket-data-samples.tar.gz) | Tick-level Polymarket and Predict.fun crypto Up/Down history since June 2026, with the Chainlink settlement feeds, strikes and outcomes needed to recompute each settlement. |
 | **[Probalytics](https://probalytics.io)** | Data tooling | polymarket, kalshi | from $39/mo, 3-day trial | [sample](https://probalytics.io/samples/orderbook_sample.parquet) | Millisecond-granularity Polymarket and Kalshi history - full orderbook snapshots, fills and metadata via ClickHouse SQL, REST or Parquet export. |
 

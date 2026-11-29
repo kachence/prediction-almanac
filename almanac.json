@@ -261,17 +261,17 @@
       {
         "name": "pdata",
         "url": "https://pdata.world/data",
-        "covers": "polymarket, kalshi, manifold, myriad, limitless, opinion",
+        "covers": "polymarket, kalshi, manifold, myriad, limitless, predict-fun, opinion, gemini-predictions",
         "prices": null,
-        "format": null,
-        "granularity": null,
+        "format": "gzipped JSON lines (nightly), Parquet snapshot on Zenodo, JSON REST API, read-only Postgres",
+        "granularity": "price and 24h volume on change, at most every 30 min per market; 12-hour buckets after 7 days",
         "coverage": {
-          "range": null,
-          "completeness": "unknown",
-          "known_gaps": null
+          "range": "2026-05-present",
+          "completeness": "partial",
+          "known_gaps": "Price history is deleted 10 days after an event closes; only its final result is kept after that. Events that closed 2026-06-02 to 2026-08-11 are missing from the results archive. Volume is in each venue's own unit (shares, contracts, Manifold play money)."
         },
         "access": "free",
-        "description": "Keyless data across eight prediction-market venues in one schema - price and volume history, nightly bulk files and a resolved-event archive with each venue's result, CC BY 4.0."
+        "description": "Keyless data across twelve prediction-market venues in one schema - price and volume history, nightly bulk files and a resolved-event archive with each venue's result, CC BY 4.0."
       },
       {
         "name": "pmxt archive",
@@ -824,30 +824,6 @@
       ]
     },
     {
-      "parent": "tools",
-      "title": "Data tooling",
-      "note": "For getting, replaying and cleaning market data yourself. Anything you can only use by paying sits under Paid services instead.",
-      "item_label": "Tool",
-      "covers": true,
-      "extra": {
-        "key": "access",
-        "label": "Access"
-      },
-      "tools": [
-        {
-          "name": "Marketlens",
-          "url": "https://marketlens.trade",
-          "description": "Tick-level Polymarket book history from March 2026 across the whole catalog, not just crypto, with a backtester that models queue position, latency and slippage. Free tier, then $39/mo.",
-          "covers": "polymarket",
-          "extra": "freemium",
-          "stars": null,
-          "last_commit": null,
-          "health": null,
-          "access": "freemium"
-        }
-      ]
-    },
-    {
       "parent": "research",
       "title": "Research",
       "note": "Mostly papers, and that isn't an accident. Every venue's \"learn\" page is marketing. The 2026 academic work is free and genuinely useful: order-book microstructure, maker versus taker returns, where prices are systematically wrong, and how much arbitrage capacity really exists.",
@@ -1064,6 +1040,15 @@
     "title": "Paid services",
     "note": "These cost money, and they're here because each one publishes its price and lets you check the data before paying: a sample file, a trial, a public endpoint. That free part is what got checked, not the paid tier. Read the terms before you build on any of them.",
     "rows": [
+      {
+        "name": "Marketlens",
+        "url": "https://marketlens.trade",
+        "what": "Data tooling",
+        "covers": "polymarket",
+        "price": "from $39/mo; free key covers the last 7 days",
+        "sample": "https://huggingface.co/marketlens",
+        "description": "Tick-level Polymarket book history from March 2026 across the whole catalog, not just crypto, with a backtester that models queue position, latency and slippage."
+      },
       {
         "name": "outcometick",
         "url": "https://outcometick.com",
