@@ -6,7 +6,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 [![platforms](https://img.shields.io/badge/platforms-16-2ea44f)](#platforms)
 [![data sources](https://img.shields.io/badge/data%20sources-13-2ea44f)](#data-sources)
-[![tools](https://img.shields.io/badge/tools-45-2ea44f)](#tools)
+[![tools](https://img.shields.io/badge/tools-46-2ea44f)](#tools)
 [![hosted page](https://img.shields.io/badge/hosted-kacho.io-2ea44f)](https://kacho.io/wiki/prediction-markets-directory)
 [![generated](https://img.shields.io/badge/README-generated%20daily-blue)](SPEC.md)
 [![licence](https://img.shields.io/badge/code-MIT-lightgrey)](LICENSE)
@@ -210,6 +210,7 @@ something that isn't here,
 |---|---|---|---|
 | **[Arbitrage Analysis in Polymarket NBA Markets](https://arxiv.org/abs/2605.00864)** | polymarket | 2026 | 75M book snapshots over 173 NBA games: only 7 executable single-market arbs with a median 3.6s life, and combinatorial episodes mostly capped near 15 shares. |
 | **[Decomposing Crowd Wisdom: Domain-Specific Calibration Dynamics](https://arxiv.org/abs/2602.19520)** | kalshi, polymarket | 2026 | 353M trades across 429k Kalshi and Polymarket contracts, mapping where prices are systematically wrong - political markets stay compressed toward 50%. |
+| **[How close were prediction-market prices to outcomes?](https://doi.org/10.5281/zenodo.23212130)** | polymarket, kalshi | 2026 | 39,681 Polymarket and Kalshi markets a day before close: prices land within about one point of outcomes with a 1-3 point favourite-longshot tilt, but only once wide-spread quotes are filtered out. |
 | **[Logarithmic Market Scoring Rules](https://mason.gmu.edu/~rhanson/mktscore.pdf)** | general | 2002 | Hanson's LMSR - a scoring rule doubling as a bounded-loss automated market maker, and the pricing engine behind most subsidised event markets. |
 | **[Makers and Takers: The Economics of the Kalshi Prediction Market](https://www2.gwu.edu/~forcpgm/2026-001.pdf)** | kalshi | 2026 | Transaction-level study of 300k+ Kalshi contracts: a strong favorite-longshot bias after fees, and higher realised returns for makers than for takers. |
 | **[Optimal Market Making in Prediction Markets](https://arxiv.org/abs/2607.17991)** | general | 2026 | Derives optimal bid and ask quotes for binary event contracts via an HJB equation, handling inventory and terminal settlement risk - the binary analogue of Avellaneda-Stoikov. |

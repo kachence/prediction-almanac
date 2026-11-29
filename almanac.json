@@ -8,7 +8,7 @@
   "counts": {
     "platforms": 16,
     "sources": 14,
-    "tools": 45
+    "tools": 46
   },
   "platform_groups": [
     {
@@ -841,6 +841,17 @@
           "url": "https://arxiv.org/abs/2602.19520",
           "description": "353M trades across 429k Kalshi and Polymarket contracts, mapping where prices are systematically wrong - political markets stay compressed toward 50%.",
           "covers": "kalshi, polymarket",
+          "extra": "2026",
+          "stars": null,
+          "last_commit": null,
+          "health": null,
+          "access": null
+        },
+        {
+          "name": "How close were prediction-market prices to outcomes?",
+          "url": "https://doi.org/10.5281/zenodo.23212130",
+          "description": "39,681 Polymarket and Kalshi markets a day before close: prices land within about one point of outcomes with a 1-3 point favourite-longshot tilt, but only once wide-spread quotes are filtered out.",
+          "covers": "polymarket, kalshi",
           "extra": "2026",
           "stars": null,
           "last_commit": null,
