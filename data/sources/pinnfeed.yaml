@@ -1,0 +1,13 @@
+slug: pinnfeed
+name: PinnFeed
+url: https://pinnfeed.io
+kind: odds-feed
+format: null
+granularity: null
+coverage:
+  range: null
+  completeness: unknown
+  known_gaps: null
+access: freemium
+description: "Pinnacle prematch and live odds over REST and WebSocket with a no-vig fair price and probability per outcome; free key gives 30-second-delayed REST on two sports, no Pinnacle account."
+tags: [sports, api, ai]
