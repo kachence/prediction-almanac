@@ -5,7 +5,7 @@ repo: https://github.com/chainstacklabs/polymarket-alpha-bot
 category: bot
 platforms: [polymarket]
 github:
-  stars: 187
+  stars: 188
   last_commit: '2026-12-02'
   license: Apache-2.0
   archived: false
