@@ -5,8 +5,8 @@ repo: https://github.com/ccxt/ccxt
 category: bot
 platforms: [polymarket, kalshi, limitless, myriad]
 github:
-  stars: 45079
-  last_commit: '2026-12-04'
+  stars: 45093
+  last_commit: '2026-12-05'
   license: MIT
   archived: false
   health: active
