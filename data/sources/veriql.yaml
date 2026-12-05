@@ -1,0 +1,13 @@
+slug: veriql
+name: veriql Forecast Desk
+url: https://forecast.veriql.app
+kind: odds-feed
+format: null
+granularity: null
+coverage:
+  range: null
+  completeness: unknown
+  known_gaps: null
+access: freemium
+description: "Model probabilities that BTC, ETH, SOL, XRP or NEAR touches or ends beyond +/-1% to +/-13% levels within 8h or 24h windows, published before each window and scored in public after."
+tags: [crypto, api, calibration, short-term]
