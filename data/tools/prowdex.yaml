@@ -1,0 +1,7 @@
+slug: prowdex
+name: Prow
+url: https://prowdex.com/predictions
+category: aggregator
+platforms: [polymarket, predict-fun]
+description: "Non-custodial app listing Polymarket, predict.fun and Hyperliquid prediction markets in one feed, with each venue's price for the same event and order placement from your own accounts."
+tags: [multi-venue, cross-platform, execution, onchain]
