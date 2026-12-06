@@ -1,0 +1,15 @@
+slug: oracle-guard-mcp
+name: oracle-guard-mcp
+url: https://github.com/spleyapp/oracle-guard-mcp
+repo: https://github.com/spleyapp/oracle-guard-mcp
+category: dashboard
+platforms: [polymarket, limitless, kalshi]
+access: freemium
+github:
+  stars: null
+  last_commit: null
+  license: null
+  archived: null
+  health: null
+description: "Read-only CLI and MCP server grading Polymarket and Limitless rules for ambiguous wording, missing cutoffs and UMA disputes, and diffing settlement terms across venues; portfolio audits paid."
+tags: [cli, agents, cross-platform, no-signup]
