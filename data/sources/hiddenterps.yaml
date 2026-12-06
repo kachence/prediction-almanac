@@ -1,0 +1,14 @@
+slug: hiddenterps
+name: polymarket-f1-dataset
+url: https://huggingface.co/datasets/HiddenTerps/polymarket-f1-dataset
+platforms: [polymarket]
+kind: dataset
+format: null
+granularity: null
+coverage:
+  range: null
+  completeness: unknown
+  known_gaps: null
+access: free
+description: "Polymarket Formula 1 markets joined to race results: 545 events, 2.46M trades, hourly price history and a pre-race table of implied probabilities at nine horizons; no open licence."
+tags: [sports, historical, backtesting, calibration]
