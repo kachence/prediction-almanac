@@ -1,0 +1,18 @@
+slug: science
+name: Science Markets
+url: https://science.markets/markets
+mechanism: onchain-amm
+status: live
+launched: null
+geo:
+  model: unknown
+  source: null
+  as_of: null
+  notes: null
+metrics:
+  volume_usd: null
+  period: null
+  source: null
+  as_of: null
+description: "Solana markets on named scientific hypotheses such as P vs NP and the Riemann hypothesis, priced by Raydium AMM pools, with settlement rules hashed on-chain and a weekly AI estimate shown."
+tags: [solana, amm, science, onchain]
