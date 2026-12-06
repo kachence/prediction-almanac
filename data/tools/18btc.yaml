@@ -1,0 +1,7 @@
+slug: 18btc
+name: Prediction Market Odds Board
+url: https://18btc.cc/tool/odds-board
+category: dashboard
+platforms: [polymarket]
+description: "Free no-signup board turning Polymarket's daily BTC and ETH above/below markets into an implied-probability ladder with spot and implied median, plus top crypto events by 24h volume."
+tags: [crypto, no-signup, screener]
