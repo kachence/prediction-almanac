@@ -5,8 +5,8 @@ repo: https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent
 category: bot
 platforms: [kalshi, polymarket]
 github:
-  stars: 574
-  last_commit: '2026-11-25'
+  stars: 576
+  last_commit: '2026-12-07'
   license: Apache-2.0
   archived: false
   health: active
