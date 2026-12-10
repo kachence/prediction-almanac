@@ -270,6 +270,7 @@ carry none, which the entries tell you.
 
 - [PM Atlas](https://pmatlas.xyz) - hosted dashboard mapping the platform landscape.
 - [jon-becker/prediction-market-analysis](https://github.com/jon-becker/prediction-market-analysis) - large public Polymarket + Kalshi trade dataset (also listed under [Data sources](#data-sources)).
+- [PolyAudit](https://polyaudit.site) - Read-only Polymarket wallet & slippage auditor with blind 50/50 out-of-sample backtests, +3¢ copy slippage simulation, 2026 taker fees, and thin-book detection.
 - [sindresorhus/awesome](https://github.com/sindresorhus/awesome) - the genre this almanac grew out of.
 
 ---
