@@ -1,0 +1,8 @@
+slug: prognosx
+name: PrognosX
+url: https://prognosx.com/en?src=github
+category: dashboard
+platforms: [polymarket]
+access: freemium
+description: "Polymarket sports whale tracker: per-match whale stake totals, decimal odds and a public signal record including losses; which side whales took and the live feed are Pro-only."
+tags: [sports, wallet-analysis, trader]
