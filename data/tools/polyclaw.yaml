@@ -6,7 +6,7 @@ category: bot
 platforms: [polymarket]
 github:
   stars: 366
-  last_commit: '2026-12-07'
+  last_commit: '2026-12-11'
   license: Apache-2.0
   archived: false
   health: active
