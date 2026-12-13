@@ -7,7 +7,7 @@
   },
   "counts": {
     "platforms": 16,
-    "sources": 14,
+    "sources": 15,
     "tools": 50
   },
   "platform_groups": [
@@ -424,6 +424,21 @@
         },
         "access": "gated",
         "description": "Odds feed from the sportsbook most treated as the sharp reference price, useful for pricing sports event contracts against."
+      },
+      {
+        "name": "PinnFeed",
+        "url": "https://pinnfeed.io",
+        "covers": null,
+        "prices": "Pinnacle sports lines, de-vigged",
+        "format": "JSON over REST and WebSocket, plus an MCP server",
+        "granularity": "per-outcome price with no-vig fair price, fair probability and margin",
+        "coverage": {
+          "range": "live and prematch; opening and closing lines on paid plans",
+          "completeness": "partial",
+          "known_gaps": "Free key: 30-second delay, two sports, main markets, 1,000 requests a day; real-time from $49/mo, WebSocket and closing lines from $139/mo. Not affiliated with Pinnacle and publishes no terms of use."
+        },
+        "access": "freemium",
+        "description": "Pinnacle prematch and live odds over REST and WebSocket with a no-vig fair price and probability per outcome; a free key gives 30-second-delayed REST on two sports, no Pinnacle account."
       },
       {
         "name": "The Odds API",

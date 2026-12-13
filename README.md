@@ -5,7 +5,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 [![platforms](https://img.shields.io/badge/platforms-16-2ea44f)](#platforms)
-[![data sources](https://img.shields.io/badge/data%20sources-13-2ea44f)](#data-sources)
+[![data sources](https://img.shields.io/badge/data%20sources-14-2ea44f)](#data-sources)
 [![tools](https://img.shields.io/badge/tools-50-2ea44f)](#tools)
 [![hosted page](https://img.shields.io/badge/hosted-kacho.io-2ea44f)](https://kacho.io/wiki/prediction-markets-directory)
 [![generated](https://img.shields.io/badge/README-generated%20daily-blue)](SPEC.md)
@@ -136,6 +136,7 @@ would only push the useful entries further down the page.
 | **[Open-Meteo](https://open-meteo.com)** | Weather | JSON REST · hourly forecast, ensemble members, historical reanalysis | 1940-present, plus forecasts (full) | Non-commercial use is free without a key; commercial use needs a paid plan. Ensembles are raw members, so you compute the probability yourself. |
 | **[Oracle Markets](https://oraclemarkets.io/predictions)** | - | - | - (unknown) | - |
 | **[Pinnacle API](https://github.com/pinnacleapi)** | Sports | JSON REST · pre-match and live odds, lines, limits | live only (partial) | Account credentials required, and no history - Pinnacle is a sharp sportsbook, so this is a pricing benchmark rather than a dataset. |
+| **[PinnFeed](https://pinnfeed.io)** | Pinnacle sports lines, de-vigged | JSON over REST and WebSocket, plus an MCP server · per-outcome price with no-vig fair price, fair probability and margin | live and prematch; opening and closing lines on paid plans (partial) | Free key: 30-second delay, two sports, main markets, 1,000 requests a day; real-time from $49/mo, WebSocket and closing lines from $139/mo. Not affiliated with Pinnacle and publishes no terms of use. |
 | **[The Odds API](https://the-odds-api.com)** | Sports | JSON REST · odds by bookmaker, per market | live + limited history (partial) | The free tier is request-capped and keyed; historical odds sit behind a paid plan, and bookmaker coverage varies by region. |
 
 *This list is short on purpose. A directory that lists everything is as useless as one
