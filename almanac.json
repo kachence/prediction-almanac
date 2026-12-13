@@ -7,7 +7,7 @@
   },
   "counts": {
     "platforms": 16,
-    "sources": 15,
+    "sources": 16,
     "tools": 51
   },
   "platform_groups": [
@@ -302,6 +302,21 @@
         },
         "access": "free",
         "description": "The most backtest-ready Polymarket tape: relayer noise stripped, resolution and fees joined, binary legs polarity-aligned with an event probability column."
+      },
+      {
+        "name": "Polymarket F1 markets (HiddenTerps)",
+        "url": "https://huggingface.co/datasets/HiddenTerps/polymarket-f1-dataset",
+        "covers": "polymarket",
+        "prices": null,
+        "format": "parquet",
+        "granularity": "trades, hourly prices, 1-minute prices around sessions, pre-race implied probabilities with results",
+        "coverage": {
+          "range": "2021-06-2026-11",
+          "completeness": "full",
+          "known_gaps": "A hand-maintained snapshot from 2026-11-26, not a live feed. No open licence on the Polymarket rows, and the OpenF1 and Jolpica columns are non-commercial. Trades before 2024-06 are rebuilt on-chain."
+        },
+        "access": "free",
+        "description": "Polymarket Formula 1 markets joined to race results: 545 events, 2.46M trades, hourly price history and a pre-race table of implied probabilities at nine horizons; no open licence."
       },
       {
         "name": "Polymarket L2 depth (vpcapitano)",

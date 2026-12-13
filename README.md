@@ -5,7 +5,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 [![platforms](https://img.shields.io/badge/platforms-16-2ea44f)](#platforms)
-[![data sources](https://img.shields.io/badge/data%20sources-14-2ea44f)](#data-sources)
+[![data sources](https://img.shields.io/badge/data%20sources-15-2ea44f)](#data-sources)
 [![tools](https://img.shields.io/badge/tools-51-2ea44f)](#tools)
 [![hosted page](https://img.shields.io/badge/hosted-kacho.io-2ea44f)](https://kacho.io/wiki/prediction-markets-directory)
 [![generated](https://img.shields.io/badge/README-generated%20daily-blue)](SPEC.md)
@@ -121,6 +121,7 @@ would only push the useful entries further down the page.
 | **[pdata](https://pdata.world/data)** | polymarket, kalshi, manifold, myriad, limitless, predict-fun, opinion, gemini-predictions | gzipped JSON lines (nightly), Parquet snapshot on Zenodo, JSON REST API, read-only Postgres · price and 24h volume on change, at most every 30 min per market; 12-hour buckets after 7 days | 2026-05-present (partial) | Price history is deleted 10 days after an event closes; only its final result is kept after that. Events that closed 2026-06-02 to 2026-08-11 are missing from the results archive. Volume is in each venue's own unit (shares, contracts, Manifold play money). |
 | **[pmxt archive](https://archive.pmxt.dev/)** | polymarket, kalshi, limitless, opinion | parquet · hourly order-book snapshots | 2026-present (partial) | Per-venue start dates differ - Polymarket from February 2026, Kalshi, Limitless and Opinion from May. Polymarket splits into v1 and v2 across the CLOB migration. |
 | **[Polymarket aligned tape (TimeSeventeen)](https://huggingface.co/datasets/TimeSeventeen/Polymarket-v1)** | polymarket | parquet · trades with resolution, fees and event-normalised probability | 2022-11-2026-04, v2 continues to date (full) | Needs the companion v2 repo for coverage past the April 2026 migration. Do not pool binary, up-down and NegRisk markets without checking category. |
+| **[Polymarket F1 markets (HiddenTerps)](https://huggingface.co/datasets/HiddenTerps/polymarket-f1-dataset)** | polymarket | parquet · trades, hourly prices, 1-minute prices around sessions, pre-race implied probabilities with results | 2021-06-2026-11 (full) | A hand-maintained snapshot from 2026-11-26, not a live feed. No open licence on the Polymarket rows, and the OpenF1 and Jolpica columns are non-commercial. Trades before 2024-06 are rebuilt on-chain. |
 | **[Polymarket L2 depth (vpcapitano)](https://huggingface.co/datasets/vpcapitano/polymarket-genesis-liquidity)** | polymarket | parquet · 10-level book depth, spread, best bid/ask | 2025-10-2026-03 (partial) | Six months only, and no resolution column - join outcomes yourself. |
 | **[prediction-market-analysis](https://github.com/jon-becker/prediction-market-analysis)** | polymarket, kalshi | compressed bulk dataset (~36GB) · trade | through 2025 (partial) | A research framework as much as a dataset - it ships indexers for collecting new data, so freshness depends on running them yourself. |
 
