@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-12",
+  "generated_on": "2026-12-13",
   "site": {
     "title": "Prediction Almanac",
     "repo": "kachence/prediction-almanac",
@@ -8,7 +8,7 @@
   "counts": {
     "platforms": 16,
     "sources": 14,
-    "tools": 49
+    "tools": 50
   },
   "platform_groups": [
     {
@@ -809,6 +809,17 @@
           "last_commit": null,
           "health": null,
           "access": null
+        },
+        {
+          "name": "PrognosX",
+          "url": "https://prognosx.com/en",
+          "description": "Polymarket sports whale feed: every $1K+ trade per match with price moves, free on a 30-minute delay; instant feed, wallet grades, signals and alerts in Pro at $9/mo.",
+          "covers": "polymarket",
+          "extra": "freemium",
+          "stars": null,
+          "last_commit": null,
+          "health": null,
+          "access": "freemium"
         },
         {
           "name": "Resolve Markets",

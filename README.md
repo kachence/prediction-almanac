@@ -6,7 +6,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 [![platforms](https://img.shields.io/badge/platforms-16-2ea44f)](#platforms)
 [![data sources](https://img.shields.io/badge/data%20sources-13-2ea44f)](#data-sources)
-[![tools](https://img.shields.io/badge/tools-49-2ea44f)](#tools)
+[![tools](https://img.shields.io/badge/tools-50-2ea44f)](#tools)
 [![hosted page](https://img.shields.io/badge/hosted-kacho.io-2ea44f)](https://kacho.io/wiki/prediction-markets-directory)
 [![generated](https://img.shields.io/badge/README-generated%20daily-blue)](SPEC.md)
 [![licence](https://img.shields.io/badge/code-MIT-lightgrey)](LICENSE)
@@ -195,6 +195,7 @@ something that isn't here,
 | **[Polyguana](https://polyguana.com)** | polymarket | free | Live rankings across 157k Polymarket markets with 24h movers, a category heatmap, watchlist alerts and a resolved-market archive. |
 | **[Polysights](https://www.polysights.xyz)** | polymarket | freemium | Polymarket analytics suite: market screener, trader and portfolio analytics, a sharp-wallet scanner, and API, MCP and CLI access. |
 | **[PolyTracer](https://polytracer.app)** | polymarket | free | Polymarket wallet analyzer: paste any address and it replays every fill from Polygon chain data, recomputing win rate, ROI and P&L, with per-category breakdowns and a live whale feed. |
+| **[PrognosX](https://prognosx.com/en)** | polymarket | freemium | Polymarket sports whale feed: every $1K+ trade per match with price moves, free on a 30-minute delay; instant feed, wallet grades, signals and alerts in Pro at $9/mo. |
 | **[Resolve Markets](https://resolvemarkets.com)** | polymarket, kalshi, predict-fun, predictit, manifold | freemium | Multi-venue suite with separate Kalshi, Polymarket and predict.fun dashboards, whale watch, contract comparison and a purpose-built negative-risk tool. |
 
 ## Research
@@ -274,5 +275,5 @@ carry none, which the entries tell you.
 
 ---
 
-_Generated 2026-12-12 from [`data/`](data/). Found something dead? The refresh bot
+_Generated 2026-12-13 from [`data/`](data/). Found something dead? The refresh bot
 probably will too, but [open an issue](https://github.com/kachence/prediction-almanac/issues) anyway._
