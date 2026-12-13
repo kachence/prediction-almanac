@@ -3,5 +3,5 @@ name: Prow
 url: https://prowdex.com/predictions
 category: aggregator
 platforms: [polymarket, predict-fun]
-description: "Non-custodial app listing Polymarket, predict.fun and Hyperliquid prediction markets in one feed, with each venue's price for the same event and order placement from your own accounts."
+description: "Non-custodial app matching events across Polymarket, predict.fun and Hyperliquid, flagging cross-venue gaps and resolution differences; bets from your accounts carry a 1% fee from 2027."
 tags: [multi-venue, cross-platform, execution, onchain]
