@@ -2,12 +2,13 @@ slug: pinnfeed
 name: PinnFeed
 url: https://pinnfeed.io
 kind: odds-feed
-format: null
-granularity: null
+prices: Pinnacle sports lines, de-vigged
+format: JSON over REST and WebSocket, plus an MCP server
+granularity: per-outcome price with no-vig fair price, fair probability and margin
 coverage:
-  range: null
-  completeness: unknown
-  known_gaps: null
+  range: live and prematch; opening and closing lines on paid plans
+  completeness: partial
+  known_gaps: "Free key: 30-second delay, two sports, main markets, 1,000 requests a day; real-time from $49/mo, WebSocket and closing lines from $139/mo. Not affiliated with Pinnacle and publishes no terms of use."
 access: freemium
-description: "Pinnacle prematch and live odds over REST and WebSocket with a no-vig fair price and probability per outcome; free key gives 30-second-delayed REST on two sports, no Pinnacle account."
-tags: [sports, api, ai]
+description: "Pinnacle prematch and live odds over REST and WebSocket with a no-vig fair price and probability per outcome; a free key gives 30-second-delayed REST on two sports, no Pinnacle account."
+tags: [sports, api]
