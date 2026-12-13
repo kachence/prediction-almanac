@@ -1,0 +1,15 @@
+slug: crossarb
+name: CrossArb
+url: https://github.com/adityawirawan002/crossarb
+repo: https://github.com/adityawirawan002/crossarb
+category: arbitrage
+platforms: [polymarket, kalshi, limitless]
+access: freemium
+github:
+  stars: null
+  last_commit: null
+  license: null
+  archived: null
+  health: null
+description: "Scanner pairing Polymarket, Kalshi and Limitless markets via rule-based matching, showing post-fee lock arbs and 2%+ mid divergences; free top-10 feed and keyless MCP, Pro in USDC."
+tags: [arbitrage, cross-platform, multi-venue, no-signup]
