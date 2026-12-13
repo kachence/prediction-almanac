@@ -6,7 +6,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 [![platforms](https://img.shields.io/badge/platforms-16-2ea44f)](#platforms)
 [![data sources](https://img.shields.io/badge/data%20sources-14-2ea44f)](#data-sources)
-[![tools](https://img.shields.io/badge/tools-50-2ea44f)](#tools)
+[![tools](https://img.shields.io/badge/tools-51-2ea44f)](#tools)
 [![hosted page](https://img.shields.io/badge/hosted-kacho.io-2ea44f)](https://kacho.io/wiki/prediction-markets-directory)
 [![generated](https://img.shields.io/badge/README-generated%20daily-blue)](SPEC.md)
 [![licence](https://img.shields.io/badge/code-MIT-lightgrey)](LICENSE)
@@ -181,6 +181,7 @@ something that isn't here,
 | **[Adjacent News](https://adj.news)** | polymarket, kalshi, manifold, metaculus | free | News and research terminal built around prediction-market data, with a market-data API. |
 | **[Can I Bet In?](https://canibetin.com/prediction-market-price-gaps/)** | kalshi, polymarket, predictit | free | Free no-signup comparison of the same outcomes across Kalshi, Polymarket and PredictIt, refreshed about every minute, with a public JSON feed of every matched price. |
 | **[Dissonance.fi](https://dissonance.fi)** | polymarket, kalshi, limitless | freemium | Cross-venue arbitrage feed across Kalshi, Polymarket, Limitless, ProphetX and Novig: fee- and depth-checked pair and bundle arbs, free Telegram alerts, full signal feed in prepaid Pro. |
+| **[Prow](https://prowdex.com/predictions)** | polymarket, predict-fun | free | Non-custodial app matching events across Polymarket, predict.fun and Hyperliquid, flagging cross-venue gaps and resolution differences; bets from your accounts carry a 1% fee from 2027. |
 
 ### Dashboards & market data
 
