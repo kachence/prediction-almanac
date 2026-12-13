@@ -5,8 +5,8 @@ repo: https://github.com/ryanfrigo/kalshi-ai-trading-bot
 category: bot
 platforms: [kalshi]
 github:
-  stars: 676
-  last_commit: '2026-12-12'
+  stars: 677
+  last_commit: '2026-12-13'
   license: MIT
   archived: false
   health: active
