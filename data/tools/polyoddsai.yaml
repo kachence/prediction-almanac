@@ -1,0 +1,8 @@
+slug: polyoddsai
+name: PolyOdds AI
+url: https://www.polyoddsai.com
+category: dashboard
+platforms: [polymarket]
+access: freemium
+description: "AI probability estimates set against live Polymarket, Kalshi and PredictIt prices, with every call graded publicly; 3 free research runs a day, though its own Brier skill vs market is negative."
+tags: [ai, calibration, multi-venue, forecasting]
