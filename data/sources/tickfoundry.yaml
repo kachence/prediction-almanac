@@ -1,0 +1,16 @@
+slug: tickfoundry
+name: TickFoundry
+url: https://tickfoundry.com/pricing
+platforms: [polymarket, kalshi]
+kind: dataset
+format: null
+granularity: null
+coverage:
+  range: null
+  completeness: unknown
+  known_gaps: null
+access: paid
+price: from $29/month per venue
+sample: https://tickfoundry.com/samples
+description: "Polymarket and Kalshi order books recorded on every change at top of book, 10 or 25 levels, plus trades and on-chain fills, as daily Parquet or CSV files or a REST API."
+tags: [orderbook-history, historical, backtesting, multi-venue]
