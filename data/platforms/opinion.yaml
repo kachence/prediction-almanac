@@ -13,7 +13,7 @@ geo:
   as_of: "2026-08-13"
   notes: "Terms section 4 'Restricted Jurisdictions' lists 14 countries plus Ontario (sub-national) and Crimea, Donetsk and Luhansk, and bars VPN circumvention. Restricted users get a view-only mode: news and prices, no trading. Taiwan is listed as 'Taiwan Province' beside Hong Kong and the PRC."
 metrics:
-  volume_usd: 186492395
+  volume_usd: 186499894
   period: 30d
   source: defillama (opinion)
   as_of: "2026-12-16"

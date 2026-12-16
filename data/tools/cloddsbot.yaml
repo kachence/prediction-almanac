@@ -5,7 +5,7 @@ repo: https://github.com/alsk1992/CloddsBot
 category: bot
 platforms: [polymarket, kalshi, manifold, metaculus, predict-fun]
 github:
-  stars: 3181
+  stars: 3182
   last_commit: '2026-12-11'
   license: MIT
   archived: false
