@@ -1,0 +1,7 @@
+slug: predictscope
+name: PredictScope
+url: https://predictscope.app
+category: dashboard
+platforms: [polymarket, kalshi]
+description: "Polymarket and Kalshi dashboard with live markets on an interactive globe, macro outcomes such as Fed decisions paired across venues against forecasts, and a top-trader smart-money feed."
+tags: [multi-venue, macro, wallet-analysis, no-signup]
