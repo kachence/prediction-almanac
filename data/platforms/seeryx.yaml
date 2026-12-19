@@ -1,0 +1,18 @@
+slug: seeryx
+name: Seeryx
+url: https://seeryx.com
+mechanism: onchain-clob
+status: live
+launched: null
+geo:
+  model: unknown
+  source: null
+  as_of: null
+  notes: null
+metrics:
+  volume_usd: null
+  period: null
+  source: null
+  as_of: null
+description: "Solana CLOB prediction market with off-chain matching and on-chain USDC settlement, running 5-minute to daily crypto Up/Down rounds, 15-minute stock rounds and event markets."
+tags: [solana, clob, crypto, short-term]
