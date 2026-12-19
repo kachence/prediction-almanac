@@ -1,0 +1,8 @@
+slug: precisionalgorithms
+name: Precision Algorithms
+url: https://markets.precisionalgorithms.com
+category: dashboard
+platforms: [polymarket, kalshi]
+access: freemium
+description: "Research board for selected Kalshi and Polymarket contracts pairing settlement rules, venue price, model probability estimates and sources, with read-only API and MCP access; wider coverage on paid pl"
+tags: [research, api, no-signup, ai]
