@@ -1,0 +1,8 @@
+slug: polyaudit
+name: PolyAudit
+url: https://polyaudit.site
+category: dashboard
+platforms: [polymarket]
+access: freemium
+description: "Read-only Polymarket wallet auditor that backtests copying a wallet on a blind 50/50 out-of-sample split with slippage and taker fees, and flags traps like thin books and bond farming."
+tags: [wallet-analysis, backtesting, trader]
