@@ -1,0 +1,7 @@
+slug: libertatem
+name: "Polymarket's disputes moved to UMA's managed oracle: 27.4% of disputed proposals are reversed, not 12.1%"
+url: https://libertatem.pro/research/polymarket-disputes-moved-oracles
+category: research
+platforms: [polymarket]
+description: "UMA dispute events on Polygon, Dec 2025-Dec 2026: 91.5% moved to the managed oracle, and 27.4% of disputed Polymarket proposals reversed, not the 12.1% seen reading the original oracle only."
+tags: [research, onchain, wallet-analysis, historical]
