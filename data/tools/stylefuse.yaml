@@ -1,0 +1,8 @@
+slug: stylefuse
+name: Polymarket Multi-Asset Quantitative Arbitrage Terminal
+url: https://stylefuse.top/quant-arb
+category: dashboard
+platforms: [polymarket]
+access: freemium
+description: "Polymarket prices set against CME Fed funds futures for FOMC markets, Deribit option surfaces for crypto touch markets and weather ensembles for temperature contracts; free top-4 preview per class."
+tags: [weather, macro, crypto, screener]
