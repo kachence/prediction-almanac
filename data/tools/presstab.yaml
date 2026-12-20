@@ -1,0 +1,7 @@
+slug: presstab
+name: Press Tab
+url: https://presstab.gg
+category: dashboard
+platforms: [polymarket, kalshi]
+description: "Free esports dashboard for CS2, LoL, Valorant and Dota 2 showing Polymarket and Kalshi match prices side by side with live scores, price history and a favourites record."
+tags: [sports, cross-platform, no-signup, multi-venue]
