@@ -176,6 +176,7 @@ something that isn't here,
 
 | Tool | Covers | Access | Description |
 |---|---|---|---|
+| **[QuantEdge 2026 Tax & Bridge](https://bgdnkor.github.io/local-tools/tax-2026.html)** | polymarket, hyperliquid | free | Client-side 2026 IRS Form 8949 & Koinly CSV tax exporter (with `userFillsByTime` + funding) plus a [0-KYC Polygon USDC.e bridge](https://bgdnkor.github.io/local-tools/bridge.html). |
 | **[Prediction Market News](https://predictionmarketnews.org)** | polymarket, kalshi | free | Cross-venue screener over 10,752 matched Polymarket and Kalshi markets, showing consensus odds, per-venue spread, open interest, depth and resolution rules. |
 | **[Predicts.guru](https://www.predicts.guru)** | polymarket, kalshi, limitless | free | No-login wallet checker, smart-money radar and live trade feed, plus an arbitrage scanner matching Polymarket against Kalshi and Limitless. |
 | **[Chironus Scanner](https://chironus.com/scanner)** | polymarket, kalshi | freemium | Scanner across all live Polymarket and Kalshi markets with category, volume, price-band and time-to-close filters; free tier serves delayed prices. |
