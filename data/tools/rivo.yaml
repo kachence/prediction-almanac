@@ -1,0 +1,8 @@
+slug: rivo
+name: RivoMarkets
+url: https://rivo.markets
+category: dashboard
+platforms: [kalshi, polymarket]
+access: freemium
+description: "Whale-trade feed and per-trader leaderboards across Kalshi, Polymarket, Polymarket US, Gemini and Hyperliquid, free without signup; copy-trading bots, alerts and API from $12/week."
+tags: [wallet-analysis, multi-venue, trader, no-signup]
