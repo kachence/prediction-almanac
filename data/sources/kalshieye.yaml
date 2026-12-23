@@ -1,0 +1,16 @@
+slug: kalshieye
+name: Kalshi Eye
+url: https://kalshieye.com
+platforms: [kalshi, polymarket, limitless]
+kind: dataset
+format: null
+granularity: null
+coverage:
+  range: null
+  completeness: unknown
+  known_gaps: null
+access: paid
+price: from $79/mo (founding $39.50/mo until Dec 31)
+sample: https://kalshieye.com#TODO-free-sample
+description: "Every order book change and trade on Kalshi, Polymarket and Limitless since October 2026, timed against the CF Benchmarks and Chainlink prices their crypto markets settle on; daily Parquet."
+tags: [orderbook-history, multi-venue, backtesting, crypto]
