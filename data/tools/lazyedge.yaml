@@ -1,0 +1,8 @@
+slug: lazyedge
+name: LazyEdge
+url: https://lazyedge.net
+category: dashboard
+platforms: [kalshi, polymarket]
+access: freemium
+description: "NBA and NFL model win, total and prop probabilities beside live prediction-market prices, repriced in play, with a public graded record; one game a day free via MCP, full board paid."
+tags: [sports, calibration, api, ai]
