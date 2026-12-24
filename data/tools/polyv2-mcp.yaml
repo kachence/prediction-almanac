@@ -1,0 +1,14 @@
+slug: polyv2-mcp
+name: polyv2-mcp
+url: https://github.com/QuiXilver777/polyv2-mcp
+repo: https://github.com/QuiXilver777/polyv2-mcp
+category: data
+platforms: [polymarket]
+github:
+  stars: null
+  last_commit: null
+  license: null
+  archived: null
+  health: null
+description: "Read-only Polymarket CLOB V2 MCP server and CLI: market search, L2 book inspector, per-market taker fee and breakeven-edge calculator, and a V1-to-V2 migration linter."
+tags: [cli, clob, ai, no-signup]
