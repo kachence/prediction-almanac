@@ -1,0 +1,8 @@
+slug: predictionterminal
+name: Prediction Terminal
+url: https://predictionterminal.xyz
+category: dashboard
+platforms: [polymarket, kalshi]
+access: freemium
+description: "Polymarket, Kalshi and Hyperliquid terminal with trader Smart Scores, smart-money tracking, odds comparison, live order books and P&L views; lists past 50 rows need a free account."
+tags: [wallet-analysis, multi-venue, trader, screener]
