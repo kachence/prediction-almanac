@@ -1,0 +1,15 @@
+slug: polyoracle-watch-alerts
+name: PolyOracleWatch Alerts
+url: https://github.com/jimmyhype/polyoracle-watch-alerts
+repo: https://github.com/jimmyhype/polyoracle-watch-alerts
+category: alerting
+platforms: [polymarket]
+access: freemium
+github:
+  stars: null
+  last_commit: null
+  license: null
+  archived: null
+  health: null
+description: "Polymarket UMA oracle monitor: proposals, disputes and settlements with decoded rules, plus $5k+ whale fills, free on a 15-minute delay via dashboard and RSS; real-time feed $19/mo."
+tags: [onchain, no-signup, resolution, wallet-analysis]
