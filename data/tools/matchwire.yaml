@@ -1,0 +1,10 @@
+slug: matchwire
+name: matchwire
+url: https://matchwire.win
+category: data
+platforms: [kalshi, polymarket, predict-fun, sxbet]
+access: paid
+price: from $99/mo, 14-day trial (card on file)
+sample: https://matchwire.win/pricing/
+description: "Hosted mapping API giving one shared ID per sports game across Kalshi, Polymarket US and International, Predict.fun and SX Bet, with lines matched on spreads, totals and props; REST, SSE, MCP."
+tags: [sports, cross-platform, api, multi-venue]
