@@ -1,0 +1,8 @@
+slug: sports-ai
+name: Sports AI
+url: https://www.sports-ai.dev/prediction-markets
+category: dashboard
+platforms: [polymarket, kalshi]
+access: freemium
+description: "Sports dashboards setting Polymarket and Kalshi match prices beside a model's no-vig fair probability per outcome; live value-bet alerts go through its Betting Bot."
+tags: [sports, ai, cross-platform]
