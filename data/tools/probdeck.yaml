@@ -1,0 +1,7 @@
+slug: probdeck
+name: ProbDeck
+url: https://probdeck.com
+category: arbitrage
+platforms: [polymarket, kalshi]
+description: "Free no-signup screen of Polymarket and Kalshi odds side by side, flagging after-fee locked arbs and value bets, with a whale-trade tape and free alerts by browser, SMS, email, Telegram or Discord."
+tags: [arbitrage, cross-platform, no-signup, screener]
