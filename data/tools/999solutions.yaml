@@ -1,0 +1,10 @@
+slug: 999solutions
+name: PolyGap
+url: https://polygap.999solutions.fr
+category: dashboard
+platforms: [polymarket]
+access: paid
+price: €400 once, plus your own Claude plan billed separately
+sample: https://polygap.999solutions.fr/
+description: "French-language desktop app comparing Polymarket odds with estimates from two AI analysts, one blind to the price, with dated sources and objections; places no bets."
+tags: [ai, forecasting, politics]
