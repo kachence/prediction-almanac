@@ -1,0 +1,8 @@
+slug: neuramance
+name: EdgeTape
+url: https://edgetape.neuramance.com
+category: dashboard
+platforms: [polymarket, kalshi]
+access: freemium
+description: "Kalshi liquidity-incentive pools with reward and spread, Polymarket 24h volume and CLOB imbalance, plus SEC 8-K catalysts; free no-signup top-5 preview, all 40 rows from $29/mo."
+tags: [multi-venue, no-signup, microstructure, screener]
