@@ -1,0 +1,16 @@
+slug: rowndtech
+name: ROWNDTECH
+url: https://rowndtech.com
+platforms: [polymarket, kalshi]
+kind: odds-feed
+format: null
+granularity: null
+coverage:
+  range: null
+  completeness: unknown
+  known_gaps: null
+access: paid
+price: from $29 a month
+sample: https://app.rowndtech.com/en/demo.html
+description: "Live air temperature at 81 airports used by weather contracts, a new figure each minute to hundredths of a degree with a spread and timestamps, over REST and WebSocket."
+tags: [weather, api, short-term]
