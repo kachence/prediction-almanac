@@ -1,0 +1,8 @@
+slug: diaphano
+name: PredSpread
+url: https://diaphano.us/markets
+category: arbitrage
+platforms: [polymarket, kalshi]
+access: freemium
+description: "Polymarket vs Kalshi spread screener over matched contracts, refreshed every 5 minutes, with a two-leg arb calculator and keyless JSON feed; instant alerts and history in Pro at $29/mo."
+tags: [arbitrage, cross-platform, no-signup, api]
