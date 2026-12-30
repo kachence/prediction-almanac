@@ -5,8 +5,8 @@ repo: https://github.com/chainstacklabs/polyclaw
 category: bot
 platforms: [polymarket]
 github:
-  stars: 366
-  last_commit: '2026-12-11'
+  stars: 367
+  last_commit: '2026-12-30'
   license: Apache-2.0
   archived: false
   health: active

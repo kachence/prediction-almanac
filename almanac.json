@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-29",
+  "generated_on": "2026-12-30",
   "site": {
     "title": "Prediction Almanac",
     "repo": "kachence/prediction-almanac",
@@ -21,7 +21,7 @@
           "url": "https://polymarket.com",
           "type": "CLOB, Polygon",
           "launched": 2020,
-          "volume": "$2.1B/30d",
+          "volume": "$2B/30d",
           "geo": {
             "text": "🌍 exc. 🇺🇸🇬🇧🇨🇦🇦🇺 +39",
             "title": "Cannot trade: United States, United Kingdom, Canada, Australia, Germany, France, Netherlands, Italy, Japan, Singapore, Brazil, Belgium, Burundi, Belarus, DR Congo, +28 more",
@@ -34,7 +34,7 @@
           "url": "https://predict.fun",
           "type": "CLOB, Blast",
           "launched": 2024,
-          "volume": "$602.9M/30d",
+          "volume": "$604M/30d",
           "geo": {
             "text": "🌍 exc. 🇺🇸🇬🇧🇦🇺🇫🇷 +9",
             "title": "Cannot trade: United States, United Kingdom, Australia, France, Singapore, Belgium, Cuba, Iran, North Korea, Poland, Syria, Thailand, Taiwan",
@@ -60,7 +60,7 @@
           "url": "https://app.opinion.trade",
           "type": "CLOB, BNB Chain",
           "launched": 2025,
-          "volume": "$831k/30d",
+          "volume": "$840.2k/30d",
           "geo": {
             "text": "🌍 exc. 🇺🇸🇬🇧🇫🇷🇨🇳 +10",
             "title": "Cannot trade: United States, United Kingdom, France, China, Singapore, Cuba, Hong Kong, Iran, North Korea, South Korea, Poland, Syria, Thailand, Taiwan",
@@ -73,7 +73,7 @@
           "url": "https://limitless.exchange",
           "type": "CLOB, Base",
           "launched": 2024,
-          "volume": "$216.3k/30d",
+          "volume": "$194.5k/30d",
           "geo": {
             "text": "🌍 exc. 🇺🇸🇧🇾🇨🇺🇮🇷🇰🇵🇷🇺🇸🇾",
             "title": "Cannot trade: United States, Belarus, Cuba, Iran, North Korea, Russia, Syria",
@@ -86,7 +86,7 @@
           "url": "https://myriad.markets",
           "type": "CLOB, BNB Chain +3",
           "launched": 2025,
-          "volume": "$12.9k/30d",
+          "volume": "$12.7k/30d",
           "geo": {
             "text": "🌍 exc. 🇺🇸🇫🇷🇸🇬🇧🇸 +14",
             "title": "Cannot trade: United States, France, Singapore, Bahamas, Botswana, Switzerland, Iran, Cambodia, North Korea, Cayman Islands, Libya, Malta, Sudan, Somalia, Syria, +3 more",
@@ -106,7 +106,7 @@
           "url": "https://kalshi.com",
           "type": "Regulated exchange",
           "launched": 2021,
-          "volume": "$20.1B/30d",
+          "volume": "$19.8B/30d",
           "geo": {
             "text": "🌍 exc. 🇬🇧🇨🇦🇦🇺🇫🇷 +51",
             "title": "Cannot trade: United Kingdom, Canada, Australia, France, Italy, China, India, Singapore, United Arab Emirates, Afghanistan, Angola, Belgium, Burkina Faso, Bulgaria, Bolivia, +40 more",
@@ -119,7 +119,7 @@
           "url": "https://www.gemini.com/predictions",
           "type": "Regulated exchange",
           "launched": 2025,
-          "volume": "$54.2M/30d",
+          "volume": "$52.8M/30d",
           "geo": {
             "text": "only 🇺🇸",
             "title": "Can trade: United States",
@@ -489,9 +489,9 @@
           "url": "https://github.com/ccxt/ccxt",
           "description": "The long-established unified trading library, which now lists Polymarket, Kalshi, Limitless and Myriad alongside 100+ crypto exchanges across seven languages.",
           "covers": "polymarket, kalshi, limitless, myriad",
-          "extra": "45,411★ · 2026-12-29",
-          "stars": 45411,
-          "last_commit": "2026-12-29",
+          "extra": "45,430★ · 2026-12-30",
+          "stars": 45430,
+          "last_commit": "2026-12-30",
           "health": "active",
           "access": null
         },
@@ -500,8 +500,8 @@
           "url": "https://github.com/alsk1992/CloddsBot",
           "description": "Self-hosted autonomous agent spanning prediction markets, perps and DEXs, with Kelly sizing, VaR and CVaR limits and circuit breakers.",
           "covers": "polymarket, kalshi, manifold, metaculus, predict-fun",
-          "extra": "3,221★ · 2026-12-11",
-          "stars": 3221,
+          "extra": "3,247★ · 2026-12-11",
+          "stars": 3247,
           "last_commit": "2026-12-11",
           "health": "active",
           "access": null
@@ -533,9 +533,9 @@
           "url": "https://github.com/ryanfrigo/kalshi-ai-trading-bot",
           "description": "Kalshi strategy toolkit with authenticated client, position tracking, paper mode and example strategies whose losing periods the README documents.",
           "covers": "kalshi",
-          "extra": "690★ · 2026-12-21",
-          "stars": 690,
-          "last_commit": "2026-12-21",
+          "extra": "691★ · 2026-12-29",
+          "stars": 691,
+          "last_commit": "2026-12-29",
           "health": "active",
           "access": null
         },
@@ -544,8 +544,8 @@
           "url": "https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent",
           "description": "Prices baskets of related event contracts against five no-arbitrage relations at executable prices net of each venue's fees, then trades them live or on paper under pre-trade risk limits.",
           "covers": "kalshi, polymarket",
-          "extra": "653★ · 2026-12-22",
-          "stars": 653,
+          "extra": "655★ · 2026-12-22",
+          "stars": 655,
           "last_commit": "2026-12-22",
           "health": "active",
           "access": null
@@ -555,8 +555,8 @@
           "url": "https://github.com/rodlaf/KalshiMarketMaker",
           "description": "Avellaneda-Stoikov market making on Kalshi - reservation price, asymmetric quotes and inventory-risk-adjusted sizing, with portfolio caps and Docker deployment.",
           "covers": "kalshi",
-          "extra": "478★ · 2026-04-14",
-          "stars": 478,
+          "extra": "479★ · 2026-04-14",
+          "stars": 479,
           "last_commit": "2026-04-14",
           "health": "active",
           "access": null
@@ -566,8 +566,8 @@
           "url": "https://github.com/OctagonAI/kalshi-trading-bot-cli",
           "description": "CLI that researches a question, forms an independent probability, computes edge against the live book and sizes with Kelly - with a demo mode.",
           "covers": "kalshi",
-          "extra": "434★ · 2026-10-01",
-          "stars": 434,
+          "extra": "436★ · 2026-10-01",
+          "stars": 436,
           "last_commit": "2026-10-01",
           "health": "active",
           "access": null
@@ -577,9 +577,9 @@
           "url": "https://github.com/chainstacklabs/polyclaw",
           "description": "Polymarket agent skill that browses markets and executes on-chain via split plus CLOB, showing the mint path rather than naive taking.",
           "covers": "polymarket",
-          "extra": "366★ · 2026-12-11",
-          "stars": 366,
-          "last_commit": "2026-12-11",
+          "extra": "367★ · 2026-12-30",
+          "stars": 367,
+          "last_commit": "2026-12-30",
           "health": "active",
           "access": null
         },
@@ -588,8 +588,8 @@
           "url": "https://github.com/braedonsaunders/homerun",
           "description": "Write Python strategies, backtest them on L2 book replay with Cox hazard fill modelling, then run the same code in shadow or live mode.",
           "covers": "polymarket, kalshi",
-          "extra": "241★ · 2026-10-27",
-          "stars": 241,
+          "extra": "243★ · 2026-10-27",
+          "stars": 243,
           "last_commit": "2026-10-27",
           "health": "active",
           "access": null
@@ -599,9 +599,9 @@
           "url": "https://github.com/chainstacklabs/polymarket-alpha-bot",
           "description": "Finds covering portfolios across logically related markets by extracting implications, validating them, then pricing the trade on live quotes.",
           "covers": "polymarket",
-          "extra": "189★ · 2026-12-11",
+          "extra": "189★ · 2026-12-30",
           "stars": 189,
-          "last_commit": "2026-12-11",
+          "last_commit": "2026-12-30",
           "health": "active",
           "access": null
         },
@@ -610,8 +610,8 @@
           "url": "https://github.com/kachence/polymm",
           "description": "Sports market-making and arbitrage bot for Polymarket: de-vigs sportsbook odds, quotes both sides, and hedges the fills.",
           "covers": "polymarket",
-          "extra": "131★ · 2026-08-16",
-          "stars": 131,
+          "extra": "132★ · 2026-08-16",
+          "stars": 132,
           "last_commit": "2026-08-16",
           "health": "active",
           "access": null
