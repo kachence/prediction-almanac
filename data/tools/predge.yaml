@@ -1,0 +1,8 @@
+slug: predge
+name: Predge
+url: https://data.predge.io/disputes
+category: dashboard
+platforms: [polymarket]
+access: freemium
+description: "Free no-signup tracker of Polymarket markets in UMA dispute, read from Polygon, with a per-market lookup returning dispute history and settlement as an ed25519-signed record."
+tags: [onchain, no-signup, api, wallet-analysis]
