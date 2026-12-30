@@ -1,0 +1,14 @@
+slug: depthfeed
+name: DepthFeed
+url: https://depthfeed.com
+platforms: [polymarket, kalshi]
+kind: dataset
+format: null
+granularity: null
+coverage:
+  range: null
+  completeness: unknown
+  known_gaps: null
+access: freemium
+description: "Recorded full-depth Polymarket, Kalshi and Limitless books over REST, WebSocket and MCP, crypto and sports markets; a free key reaches the last 7 days, longer history is paid."
+tags: [orderbook-history, multi-venue, backtesting, api]
