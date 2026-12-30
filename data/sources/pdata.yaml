@@ -3,12 +3,12 @@ name: pdata
 url: https://pdata.world/data
 platforms: [polymarket, kalshi, manifold, myriad, limitless, predict-fun, opinion, gemini-predictions]
 kind: dataset
-format: gzipped JSON lines (nightly), Parquet snapshot on Zenodo, JSON REST API, read-only Postgres
-granularity: price and 24h volume on change, at most every 30 min per market; 12-hour buckets after 7 days
+format: Parquet files of trades (daily), gzipped JSON lines (nightly), JSON REST API, read-only Postgres
+granularity: single trades and hourly prices on 4 venues; quotes on change for all 14
 coverage:
-  range: 2026-05-present
+  range: 2021-06-present (first day differs by venue)
   completeness: partial
-  known_gaps: "Price history is deleted 10 days after an event closes; only its final result is kept after that. Events that closed 2026-06-02 to 2026-08-11 are missing from the results archive. Volume is notional US dollars, except Manifold, which is play money."
+  known_gaps: "Trades: Kalshi from 2021-06, Polymarket 2022-11, Polymarket US 2025-10-29, Hyperliquid 2026-05; no parlays or price markets that repeat every 12h or faster. Other venues: quotes only, for closed events since mid-December 2026. The nightly results file lacks most events closed 2026-06-02 to 08-11."
 access: free
-description: "Keyless data across 14 prediction-market venues in one schema - price and volume history, nightly bulk files and a resolved-event archive with each venue's result, CC BY 4.0."
+description: "Keyless data across 14 prediction-market venues in one schema - live odds and volume, single trades of four venues as Parquet files, and each market's result, CC BY 4.0."
 tags: [multi-venue, historical, open-api, no-signup]
