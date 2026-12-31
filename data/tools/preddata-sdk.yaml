@@ -1,0 +1,15 @@
+slug: preddata-sdk
+name: preddata-sdk
+url: https://github.com/sardaukardsb/preddata-sdk
+repo: https://github.com/sardaukardsb/preddata-sdk
+category: data
+platforms: [polymarket, kalshi]
+access: freemium
+github:
+  stars: null
+  last_commit: null
+  license: null
+  archived: null
+  health: null
+description: "MIT Python SDK with client-side L2 book replayers for Sardaukar's Polymarket, Polymarket US and Kalshi Parquet archives; first-of-month samples are keyless, full history is paid."
+tags: [python, orderbook-history, backtesting, multi-venue]
