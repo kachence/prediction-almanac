@@ -1,0 +1,10 @@
+slug: predicttax
+name: PredictTax
+url: https://predicttax.top
+category: data
+platforms: [kalshi, polymarket, robinhood]
+access: paid
+price: $24 one-time 2026 pass
+sample: https://predicttax.top/
+description: "Browser-local US tax reconciler for Kalshi, Polymarket and Robinhood event contracts: FIFO lots, Form 8949 vs Section 1256 comparison and TurboTax .TXF export."
+tags: [us, kalshi-polymarket-robinhood-tax, multi-venue, no-signup]
