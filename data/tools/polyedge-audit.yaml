@@ -1,0 +1,14 @@
+slug: polyedge-audit
+name: polyedge-audit
+url: https://github.com/tibo-official/polyedge-audit
+repo: https://github.com/tibo-official/polyedge-audit
+category: data
+platforms: [polymarket]
+github:
+  stars: null
+  last_commit: null
+  license: null
+  archived: null
+  health: null
+description: "Read-only Python CLI that screens Polymarket leaderboard wallets for arb, market-making and scalping noise, and walks live CLOB books for VWAP slippage and taker fees."
+tags: [wallet-analysis, python, cli, microstructure]
