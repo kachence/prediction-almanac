@@ -1,0 +1,13 @@
+slug: gribstream
+name: GribStream
+url: https://gribstream.com/demo/ensemble-forecast
+kind: odds-feed
+format: null
+granularity: null
+coverage:
+  range: null
+  completeness: unknown
+  known_gaps: null
+access: freemium
+description: "GEFS and ECMWF ensemble weather API and charts showing what share of members cross a temperature threshold by city and hour, and how that share moved since runs 12 and 24 hours earlier."
+tags: [weather, api, climate, historical]
