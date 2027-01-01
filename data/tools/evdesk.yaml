@@ -1,0 +1,10 @@
+slug: evdesk
+name: EVDESK
+url: https://evdesk.ai
+category: dashboard
+platforms: [kalshi]
+access: paid
+price: $149 a month, three days free
+sample: https://evdesk.ai/subscribe
+description: "Paid Kalshi trading desk showing the age of each resting order, your place in line, large-order flow and model prices after fees, with one-press orders from your own Kalshi account."
+tags: [microstructure, trader, execution, screener]
