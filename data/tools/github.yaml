@@ -1,0 +1,7 @@
+slug: github
+name: ScenarioMark
+url: https://eric2003yuan-sys.github.io/scenariomark/markets.html
+category: data
+platforms: [manifold]
+description: "Browser tool that joins your dated forecast log to saved Manifold resolutions, excludes forecasts made after close and compares first and last Brier scores per binary market; runs locally."
+tags: [calibration, no-signup, play-money, python]
